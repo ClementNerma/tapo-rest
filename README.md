@@ -1,5 +1,8 @@
 # Unofficial Tapo REST Api
 
+> [!NOTE]  
+> Despite what's shown in the contributors tab, AI was **NOT** used in this project. Only external, tiny PRs can be accepted when made with AI, after careful reviewing. My own work does not use AI.
+
 This program exposes a REST API to control your Tapo devices (light bulbs, strips, plugs, etc.). It is **NOT** affiliated in any way with the Tapo or TP-Link brands and is only made as a best-effort for personal use.
 
 It is based on the [unofficial Tapo API](https://crates.io/crates/tapo).
